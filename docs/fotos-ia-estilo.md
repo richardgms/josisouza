@@ -31,14 +31,14 @@ Regras para recriar fotos de unhas e da Josi (Google Perfil da Empresa, site, re
 
 ## Fluxo
 1. Gerar pela skill `gerar-imagem` (Codex, sem custo de API), 3–4 em paralelo (jobs do PowerShell).
-2. Salvar fora do repo em `Documentos\Josi Souza - Acervo de imagens\gerados-ia\<destino>\`.
+2. Salvar fora do repo em `Documentos\Josi Souza\Acervo de imagens\gerados-ia\<destino>\`.
 3. Conferir contra a referência, mostrar ao Richard, só então converter/enviar.
 
 ## Lote Google Perfil (nov/2026)
 Rascunhos e versões intermediárias em `gerados-ia\google-perfil\`; as finais aprovadas e enviadas estão em `gerados-ia\google-perfil-final\` (ver seção abaixo).
 
 ## Envio ao Google Perfil da Empresa (feito em 2026-11-10)
-- Enviado via Windsor (`google_my_business`, ação `upload_media`) usando URLs públicas temporárias em `public/gbp/` do site, removidas depois do envio. As fotos finais ficam em `Documentos\Josi Souza - Acervo de imagens\gerados-ia\google-perfil-final\`.
+- Enviado via Windsor (`google_my_business`, ação `upload_media`) usando URLs públicas temporárias em `public/gbp/` do site, removidas depois do envio. As fotos finais ficam em `Documentos\Josi Souza\Acervo de imagens\gerados-ia\google-perfil-final\`.
 - **Logo e foto de perfil ocupam o mesmo espaço** (`media/profile`): o último envio vence. Ficou a logo (monograma).
 - A categoria **PRODUCT** retornou "invalid argument" nos 3 envios; as fotos de produto foram como ADDITIONAL.
 - Enviado: capa (WA0026 real), logo, equipe (estúdio e selfie), ela trabalhando (2), unhas recriadas (4) e produtos (3, em Adicional). Interior e Fachada: nada, de propósito.

@@ -6,9 +6,9 @@ Documento de passagem entre conversas. Atualizado em 2026-11-10 (noite). Estilo 
 Perfil: **Josi Souza - Nail Design** (Windsor: `google_my_business`, local `locations/15229903899365547203`). A Josi não tem fachada e atende em espaço compartilhado cujo nome ela não quer divulgar, então não há foto de Fachada nem de Interior.
 
 ## O que foi feito (2026-11-10)
-1. Levantamento das fotos do projeto, do acervo (`Documentos\Josi Souza - Acervo de imagens`) e das reais enviadas pela Josi (WhatsApp `IMG-2026...-WA00xx.jpg`, **não são IA**; os `IMG_4xxx.PNG` são IA).
+1. Levantamento das fotos do projeto, do acervo (`Documentos\Josi Souza\Acervo de imagens`) e das reais enviadas pela Josi (WhatsApp `IMG-2026...-WA00xx.jpg`, **não são IA**; os `IMG_4xxx.PNG` são IA).
 2. Recriação com IA (skill `gerar-imagem`, ChatGPT/Codex) de 4 fotos de unhas a partir das fotos reais, com várias rodadas de ajuste (luz de celular, fundo suave, sem inventar detalhes, livro com verso liso e sem título). Regras no `fotos-ia-estilo.md` e boas práticas gerais em `~/.claude/skills/gerar-imagem/boas-praticas-fotos.md` (sincronizado para Codex e Antigravity).
-3. Lote final em `Documentos\Josi Souza - Acervo de imagens\gerados-ia\google-perfil-final\` (14 arquivos, fora do repo).
+3. Lote final em `Documentos\Josi Souza\Acervo de imagens\gerados-ia\google-perfil-final\` (14 arquivos, fora do repo).
 4. Artifact de planejamento por categoria: https://claude.ai/artifact/Pp3F6gx8GToGETCWX23ybF (privado; as decisões dele foram aplicadas depois).
 5. Windsor: o conector do Claude é uma conta só. Para separar o cliente, o Richard criou um login do Windsor com o e-mail da Josi (Trial 30 dias) e trocou o conector para essa conta. O Google Meu Negócio dela ficou conectado.
 6. Hospedagem temporária em `public/gbp/` do site (commit `69488a9`), envio ao Google por URL pública, remoção da pasta (commit `7f758d9`). As imagens ficaram no histórico do Git.
